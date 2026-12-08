@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View Forza Motorsport 3 (v3.1.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Forza Motorsport 3 (v3.1.2) Installation & Checksums (`https://pds.gemilangteknologi.com/r/forza-motorsport-3-trainer-config`)**](https://pds.gemilangteknologi.com/r/forza-motorsport-3-trainer-config)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ forza-motorsport-3-trainer-config/
 ## Search Tags & Related Queries
 
 `forza motorsport 3` · `forza motorsport 3 v3.4.4` · `forza motorsport 3 windows 11` · `forza motorsport 3 x64` · `forza motorsport 3 download` · `forza motorsport 3 github` · `forza motorsport 3 2026` · `forza motorsport 3 portable` · `forza motorsport 3 setup` · `forza motorsport 3 config`
+
+
+---
+### Search Queries & Indexed Tags
+`forza motorsport 3 cheat` · `forza motorsport 3 cheats` · `forza motorsport 3 trainer` · `forza motorsport 3 hack` · `forza motorsport 3 esp` · `forza motorsport 3 aimbot` · `forza motorsport 3 wallhack` · `forza motorsport 3 mod menu` · `forza motorsport 3 mod` · `forza motorsport 3 script` · `forza motorsport 3 free download` · `forza motorsport 3 2026`

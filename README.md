@@ -1,61 +1,24 @@
-# Forza Motorsport 3 (v3.1.2 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Forza Motorsport 3](./assets/hero.svg)
+# WEBFISHING Auto-Catch Bot, Rare Fish Spawner & Money Mod (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD WEBFISHING AUTO-CATCH BOT, RARE FISH SPAWNER & MONEY MOD — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://altaqdum.numaktech.com/r/webfishing-cheat)
 
-## Visual Preview & Active Controls (`v3.1.2`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://altaqdum.numaktech.com/r/webfishing-cheat)](https://altaqdum.numaktech.com/r/webfishing-cheat)**
 
-![Forza Motorsport 3 Interface](./assets/interface_preview.svg)
-
----
-
-### [**📦 View Forza Motorsport 3 (v3.1.2) Installation & Checksums (`https://pds.gemilangteknologi.com/r/forza-motorsport-3-trainer-config`)**](https://pds.gemilangteknologi.com/r/forza-motorsport-3-trainer-config)
-
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Forza Motorsport 3` v3.1.2)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/forza_motorsport_3_train.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**WEBFISHING Auto-Catch Bot, Rare Fish Spawner & Money Mod** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/forza_motorsport_3_train.json`)
-
-```json
-{
-  "package": "forza-motorsport-3-trainer-config",
-  "target": "Forza Motorsport 3",
-  "version": "v3.1.2",
-  "arch": "x86_64",
-  "salt": "ceeb85"
-}
-```
-
-## Repository Layout
-
-```text
-forza-motorsport-3-trainer-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/forza_motorsport_3_train.json
-├── src/core_ceeb.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://altaqdum.numaktech.com/r/webfishing-cheat**](https://altaqdum.numaktech.com/r/webfishing-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`forza motorsport 3` · `forza motorsport 3 v3.4.4` · `forza motorsport 3 windows 11` · `forza motorsport 3 x64` · `forza motorsport 3 download` · `forza motorsport 3 github` · `forza motorsport 3 2026` · `forza motorsport 3 portable` · `forza motorsport 3 setup` · `forza motorsport 3 config`
-
-
----
 ### Search Queries & Indexed Tags
-`forza motorsport 3 cheat` · `forza motorsport 3 cheats` · `forza motorsport 3 trainer` · `forza motorsport 3 hack` · `forza motorsport 3 esp` · `forza motorsport 3 aimbot` · `forza motorsport 3 wallhack` · `forza motorsport 3 mod menu` · `forza motorsport 3 mod` · `forza motorsport 3 script` · `forza motorsport 3 free download` · `forza motorsport 3 2026`
+`webfishing auto-catch bot, rare fish spawner & money mod cheat` · `webfishing auto-catch bot, rare fish spawner & money mod cheats` · `webfishing auto-catch bot, rare fish spawner & money mod trainer` · `webfishing auto-catch bot, rare fish spawner & money mod hack` · `webfishing auto-catch bot, rare fish spawner & money mod esp` · `webfishing auto-catch bot, rare fish spawner & money mod aimbot` · `webfishing auto-catch bot, rare fish spawner & money mod wallhack` · `webfishing auto-catch bot, rare fish spawner & money mod mod menu` · `webfishing auto-catch bot, rare fish spawner & money mod mod` · `webfishing auto-catch bot, rare fish spawner & money mod script` · `webfishing auto-catch bot, rare fish spawner & money mod free download` · `webfishing auto-catch bot, rare fish spawner & money mod 2026`
